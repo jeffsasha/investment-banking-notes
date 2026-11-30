@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-47-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-48-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -69,6 +69,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 45 | [GP Stakes: When Investors Buy the Manager](articles/45-gp-stakes.md) | What happens when investors buy the manager instead of the fund? |
 | 46 | [Co-Investments: Investing Alongside the Fund](articles/46-co-investments.md) | What happens when an LP stops buying the fund and starts buying the deals directly? |
 | 47 | [Fund Performance Metrics: IRR, MOIC, DPI, TVPI — How Investors Actually Judge a Fund](articles/47-fund-performance-metrics.md) | How do you tell a great fund from a well-marketed one — and did it actually beat the stock market? |
+| 48 | [The Secondary Market: Buying and Selling Stakes in Funds](articles/48-secondary-market-fund-stakes.md) | How do you sell a ten-year commitment in year six — and what is the discount really paying for? |
 
 ## Papers worth reading
 
