@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-49-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-50-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -71,6 +71,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 47 | [Fund Performance Metrics: IRR, MOIC, DPI, TVPI — How Investors Actually Judge a Fund](articles/47-fund-performance-metrics.md) | How do you tell a great fund from a well-marketed one — and did it actually beat the stock market? |
 | 48 | [The Secondary Market: Buying and Selling Stakes in Funds](articles/48-secondary-market-fund-stakes.md) | How do you sell a ten-year commitment in year six — and what is the discount really paying for? |
 | 49 | [Fundraising: How a Private Equity Fund Gets Raised](articles/49-fundraising-how-a-fund-gets-raised.md) | How does a manager convince investors to commit billions to a ten-year lock-up? |
+| 50 | [The Denominator Effect: Why LP Allocations Drift — and How Investors Fight Back](articles/50-denominator-effect.md) | Why does a market fall push you over your private equity target — and is the overweight even real? |
 
 ## Papers worth reading
 
