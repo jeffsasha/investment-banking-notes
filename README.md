@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-51-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-52-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -73,6 +73,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 49 | [Fundraising: How a Private Equity Fund Gets Raised](articles/49-fundraising-how-a-fund-gets-raised.md) | How does a manager convince investors to commit billions to a ten-year lock-up? |
 | 50 | [The Denominator Effect: Why LP Allocations Drift — and How Investors Fight Back](articles/50-denominator-effect.md) | Why does a market fall push you over your private equity target — and is the overweight even real? |
 | 51 | [Private Markets Go Retail: Interval Funds, BDCs, and the 401(k) Question](articles/51-private-markets-go-retail.md) | How do ordinary investors buy private markets — and what does quarterly liquidity really mean? |
+| 52 | [The End of the Fund: Wind-Downs, Extensions, and GP Removal](articles/52-end-of-the-fund.md) | What happens when a fund's ten-year clock runs out — and who decides whether it lives on? |
 
 ## Papers worth reading
 
