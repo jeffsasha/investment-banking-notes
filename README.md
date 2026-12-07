@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-54-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-55-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -76,6 +76,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 52 | [The End of the Fund: Wind-Downs, Extensions, and GP Removal](articles/52-end-of-the-fund.md) | What happens when a fund's ten-year clock runs out — and who decides whether it lives on? |
 | 53 | [How LPs Actually Pick a Fund: Due Diligence, Track Records, and the Reference Call](articles/53-how-lps-pick-a-fund.md) | What do institutions check before they commit — and why does the reference call matter more than the track record? |
 | 54 | [The Side Letter: How Big LPs Get Special Terms](articles/54-side-letter.md) | What do the biggest investors negotiate that everyone else never sees? |
+| 55 | [Fund Economics: How Managers Get Paid — Management Fees, Carry, and the Distribution Waterfall](articles/55-fund-economics-management-fees-carry.md) | How does a manager actually get paid — and what does the waterfall do to your return? |
 
 ## Papers worth reading
 
