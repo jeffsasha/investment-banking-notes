@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-55-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-56-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -77,6 +77,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 53 | [How LPs Actually Pick a Fund: Due Diligence, Track Records, and the Reference Call](articles/53-how-lps-pick-a-fund.md) | What do institutions check before they commit — and why does the reference call matter more than the track record? |
 | 54 | [The Side Letter: How Big LPs Get Special Terms](articles/54-side-letter.md) | What do the biggest investors negotiate that everyone else never sees? |
 | 55 | [Fund Economics: How Managers Get Paid — Management Fees, Carry, and the Distribution Waterfall](articles/55-fund-economics-management-fees-carry.md) | How does a manager actually get paid — and what does the waterfall do to your return? |
+| 56 | [The J-Curve: Why Great Funds Look Terrible in Year Three](articles/56-the-j-curve.md) | Why does a good fund show a negative IRR in year three — and when should you worry? |
 
 ## Papers worth reading
 
