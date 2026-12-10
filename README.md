@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-57-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-58-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -79,6 +79,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 55 | [Fund Economics: How Managers Get Paid — Management Fees, Carry, and the Distribution Waterfall](articles/55-fund-economics-management-fees-carry.md) | How does a manager actually get paid — and what does the waterfall do to your return? |
 | 56 | [The J-Curve: Why Great Funds Look Terrible in Year Three](articles/56-the-j-curve.md) | Why does a good fund show a negative IRR in year three — and when should you worry? |
 | 57 | [Fund of Funds: Paying Two Layers of Fees — and When It's Worth It](articles/57-fund-of-funds.md) | What does the second layer of fees cost — and what does it actually buy you? |
+| 58 | [Direct Investing and Co-Investments: Bypassing the Fund — and What It Costs](articles/58-direct-investing-co-investments.md) | What happens when a big LP skips the fund and buys the company itself? |
 
 ## Papers worth reading
 
