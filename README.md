@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-59-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-60-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -81,6 +81,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 57 | [Fund of Funds: Paying Two Layers of Fees — and When It's Worth It](articles/57-fund-of-funds.md) | What does the second layer of fees cost — and what does it actually buy you? |
 | 58 | [Direct Investing and Co-Investments: Bypassing the Fund — and What It Costs](articles/58-direct-investing-co-investments.md) | What happens when a big LP skips the fund and buys the company itself? |
 | 59 | [Workouts and Amend-and-Extends: What Happens When a Leveraged Borrower Can't Pay](articles/59-workouts-amend-and-extends.md) | When a borrower can't pay, who decides whether it gets more time, less debt, or a courtroom? |
+| 60 | [DIP Financing and Prepackaged Bankruptcies: Funding a Company Inside Chapter 11](articles/60-dip-financing-prepackaged-bankruptcies.md) | Who lends to a bankrupt company — and what does jumping the queue cost everyone else? |
 
 ## Papers worth reading
 
