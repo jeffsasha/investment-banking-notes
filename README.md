@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-62-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-63-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -84,6 +84,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 60 | [DIP Financing and Prepackaged Bankruptcies: Funding a Company Inside Chapter 11](articles/60-dip-financing-prepackaged-bankruptcies.md) | Who lends to a bankrupt company — and what does jumping the queue cost everyone else? |
 | 61 | [Liability Management Exercises: Uptiers, Drop-Downs, and the Fight Over the Credit Agreement](articles/61-liability-management-exercises.md) | How can a borrower and a majority of lenders move everyone else down the queue — without a court? |
 | 62 | [Chapter 11 Plans: Classification, Cramdown, and the Absolute Priority Rule](articles/62-chapter-11-plans-classification-cramdown.md) | How can a plan bind creditors who voted no — and who ends up owning the company? |
+| 63 | [Section 363 Sales: Selling the Company Inside Bankruptcy](articles/63-section-363-sales.md) | When the plan is not to reorganize the debtor but to auction it — who bids, who wins, and who gets the cash? |
 
 ## Papers worth reading
 
