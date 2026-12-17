@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-64-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-65-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -86,6 +86,7 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 62 | [Chapter 11 Plans: Classification, Cramdown, and the Absolute Priority Rule](articles/62-chapter-11-plans-classification-cramdown.md) | How can a plan bind creditors who voted no — and who ends up owning the company? |
 | 63 | [Section 363 Sales: Selling the Company Inside Bankruptcy](articles/63-section-363-sales.md) | When the plan is not to reorganize the debtor but to auction it — who bids, who wins, and who gets the cash? |
 | 64 | [Rights Offerings and Backstop Commitments: Who Funds the Exit?](articles/64-rights-offerings-backstop-commitments.md) | When the reorganized company needs new money, who wires it — and what does guaranteeing it cost everyone else? |
+| 65 | [Valuation in Bankruptcy: The Fight Over What the Company Is Worth](articles/65-valuation-in-bankruptcy.md) | Why does one contested number decide who owns the reorganized company — and who gets wiped out? |
 
 ## Papers worth reading
 
