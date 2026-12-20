@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-67-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-68-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -89,6 +89,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 65 | [Valuation in Bankruptcy: The Fight Over What the Company Is Worth](articles/65-valuation-in-bankruptcy.md) | Why does one contested number decide who owns the reorganized company — and who gets wiped out? |
 | 66 | [Fresh-Start Accounting and the Emerged Company](articles/66-fresh-start-accounting.md) | The morning after confirmation, why does the reorganized company open a brand-new set of books — and which numbers can you trust? |
 | 67 | [Executory Contracts and Leases: Assume, Reject, or Renegotiate](articles/67-executory-contracts-leases.md) | How can a bankrupt company keep the contracts it likes, walk away from the ones it doesn't, and leave the counterparty holding a capped claim? |
+
+| 68 | [Fraudulent Transfers and Avoidance Actions: Clawing Back Pre-Bankruptcy Payments](articles/68-fraudulent-transfers-avoidance-actions.md) | When can the estate undo a dividend, asset sale, or selective payment made before filing — and what is that claim really worth? |
 
 ## Papers worth reading
 
