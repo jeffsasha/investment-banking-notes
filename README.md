@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-68-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-69-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -91,6 +91,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 67 | [Executory Contracts and Leases: Assume, Reject, or Renegotiate](articles/67-executory-contracts-leases.md) | How can a bankrupt company keep the contracts it likes, walk away from the ones it doesn't, and leave the counterparty holding a capped claim? |
 
 | 68 | [Fraudulent Transfers and Avoidance Actions: Clawing Back Pre-Bankruptcy Payments](articles/68-fraudulent-transfers-avoidance-actions.md) | When can the estate undo a dividend, asset sale, or selective payment made before filing — and what is that claim really worth? |
+
+| 69 | [Equitable Subordination and Recharacterization: When Debt Is Not Really Debt](articles/69-equitable-subordination-recharacterization.md) | When does an insider loan get pushed behind other creditors — or treated as equity all along? |
 
 ## Papers worth reading
 
