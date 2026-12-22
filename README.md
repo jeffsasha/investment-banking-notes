@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-69-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-70-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -93,6 +93,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 68 | [Fraudulent Transfers and Avoidance Actions: Clawing Back Pre-Bankruptcy Payments](articles/68-fraudulent-transfers-avoidance-actions.md) | When can the estate undo a dividend, asset sale, or selective payment made before filing — and what is that claim really worth? |
 
 | 69 | [Equitable Subordination and Recharacterization: When Debt Is Not Really Debt](articles/69-equitable-subordination-recharacterization.md) | When does an insider loan get pushed behind other creditors — or treated as equity all along? |
+
+| 70 | [Cross-Border Restructuring and Chapter 15: When the Company Is Everywhere at Once](articles/70-cross-border-restructuring-chapter-15.md) | When assets, creditors, and courts sit in different countries, who runs the case — and who has to help? |
 
 ## Papers worth reading
 
