@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-71-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-72-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -97,6 +97,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 70 | [Cross-Border Restructuring and Chapter 15: When the Company Is Everywhere at Once](articles/70-cross-border-restructuring-chapter-15.md) | When assets, creditors, and courts sit in different countries, who runs the case — and who has to help? |
 
 | 71 | [The Automatic Stay and Adequate Protection: The Breathing Room — and Its Price](articles/71-automatic-stay-adequate-protection.md) | Filing freezes almost every creditor at once — who pays for the breathing room, and how is the bill calculated? |
+
+| 72 | [Cash Collateral Orders and the First-Day Fight: Who Controls the Money?](articles/72-cash-collateral-orders-first-day-fight.md) | Filing freezes your creditors — so why do you still need permission to make payroll? |
 
 ## Papers worth reading
 
