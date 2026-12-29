@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-73-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-74-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -101,6 +101,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 72 | [Cash Collateral Orders and the First-Day Fight: Who Controls the Money?](articles/72-cash-collateral-orders-first-day-fight.md) | Filing freezes your creditors — so why do you still need permission to make payroll? |
 
 | 73 | [Creditors' Committees and the U.S. Trustee: Who Speaks for the Unsecured?](articles/73-creditors-committees-us-trustee.md) | Thousands of unsecured creditors, none able to monitor alone — who hires their lawyers, and who watches the watchers? |
+
+| 74 | [Examiners and Chapter 11 Trustees: When Management Loses the Keys](articles/74-examiners-chapter-11-trustees.md) | When trust in management breaks down, who investigates — and who takes the keys away? |
 
 ## Papers worth reading
 
