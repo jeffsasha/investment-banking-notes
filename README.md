@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-74-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-75-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -103,6 +103,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 73 | [Creditors' Committees and the U.S. Trustee: Who Speaks for the Unsecured?](articles/73-creditors-committees-us-trustee.md) | Thousands of unsecured creditors, none able to monitor alone — who hires their lawyers, and who watches the watchers? |
 
 | 74 | [Examiners and Chapter 11 Trustees: When Management Loses the Keys](articles/74-examiners-chapter-11-trustees.md) | When trust in management breaks down, who investigates — and who takes the keys away? |
+
+| 75 | [Conversion and Dismissal: When Chapter 11 Fails](articles/75-conversion-dismissal-chapter-11-fails.md) | When reorganization stops making sense, who decides between liquidation and walking away — and by what arithmetic? |
 
 ## Papers worth reading
 
