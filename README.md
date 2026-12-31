@@ -1,7 +1,7 @@
 # Investment Banking Notes
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-75-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-76-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -105,6 +105,8 @@ No finance background needed at the start, just curiosity and basic accounting v
 | 74 | [Examiners and Chapter 11 Trustees: When Management Loses the Keys](articles/74-examiners-chapter-11-trustees.md) | When trust in management breaks down, who investigates — and who takes the keys away? |
 
 | 75 | [Conversion and Dismissal: When Chapter 11 Fails](articles/75-conversion-dismissal-chapter-11-fails.md) | When reorganization stops making sense, who decides between liquidation and walking away — and by what arithmetic? |
+
+| 76 | [Chapter 7 Liquidation: What the Trustee Actually Sells](articles/76-chapter-7-liquidation.md) | When there is no company left to save, who sells the pieces, who gets paid first, and what is left for everyone else? |
 
 ## Papers worth reading
 
